@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://dioxjjgp1gcc6"
+path="res://.godot/imported/model.skel-7c4f56be128e8cebda9c976d105d502f.spskel"
+
+[deps]
+
+source_file="res://RA/models/passenger/model.skel"
+dest_files=["res://.godot/imported/model.skel-7c4f56be128e8cebda9c976d105d502f.spskel"]
+
+[params]
+

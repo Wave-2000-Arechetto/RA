@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://bijep0mnaoh7l"
+path="res://.godot/imported/char_215_mantic.atlas-2300a523e0668ebc8c41c3aa60ba59c0.spatlas"
+
+[deps]
+
+source_file="res://RA/models/manticore/char_215_mantic.atlas"
+dest_files=["res://.godot/imported/char_215_mantic.atlas-2300a523e0668ebc8c41c3aa60ba59c0.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://es5svohuhm7k"
+path="res://.godot/imported/char_416_zumama.atlas-24ab1a4c9ee7c355be38cbdaba695024.spatlas"
+
+[deps]
+
+source_file="res://RA/models/eunectes/char_416_zumama.atlas"
+dest_files=["res://.godot/imported/char_416_zumama.atlas-24ab1a4c9ee7c355be38cbdaba695024.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

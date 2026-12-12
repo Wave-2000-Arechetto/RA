@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://ctcdxbtx10w8w"
+path="res://.godot/imported/char_402_tuye.atlas-e4631b10e7acb6d8b9a786858e1fb5c0.spatlas"
+
+[deps]
+
+source_file="res://RA/models/tuye/char_402_tuye.atlas"
+dest_files=["res://.godot/imported/char_402_tuye.atlas-e4631b10e7acb6d8b9a786858e1fb5c0.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

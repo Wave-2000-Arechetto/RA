@@ -1,0 +1,5 @@
+{
+  "RA_ORB_CLEAR_WATER_RING.title": "清水环",
+  "RA_ORB_CLEAR_WATER_RING.description": "[gold]被动[/gold]：回合结束时获得格挡，生命值不超过20%时额外获得1点。[gold]激发[/gold]：对所有敌人造成伤害。",
+  "RA_ORB_CLEAR_WATER_RING.smartDescription": "[gold]被动：[/gold]回合结束时获得[blue]{Passive}[/blue]点[gold]格挡[/gold]，生命值不超过20%时额外获得1点。\n[gold]激发：[/gold]对所有敌人造成[blue]{Evoke}[/blue]点伤害。"
+}

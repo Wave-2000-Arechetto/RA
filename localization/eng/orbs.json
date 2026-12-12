@@ -1,0 +1,5 @@
+{
+  "RA_ORB_CLEAR_WATER_RING.title": "Clear Water Ring",
+  "RA_ORB_CLEAR_WATER_RING.description": "[gold]Passive[/gold]: Gain Block at end of turn. Gain 1 more at 20% HP or less. [gold]Evoke[/gold]: Deal damage to ALL enemies.",
+  "RA_ORB_CLEAR_WATER_RING.smartDescription": "[gold]Passive:[/gold] Gain [blue]{Passive}[/blue] [gold]Block[/gold] at end of turn. Gain 1 more at 20% HP or less.\n[gold]Evoke:[/gold] Deal [blue]{Evoke}[/blue] damage to ALL enemies."
+}

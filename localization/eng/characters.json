@@ -1,0 +1,11 @@
+{
+  "RA_CHARACTER_RA_TEAM.title": "Reclamation Team",
+  "RA_CHARACTER_RA_TEAM.titleObject": "Reclamation Team",
+  "RA_CHARACTER_RA_TEAM.description": "Explore, build, fight, and survive.",
+  "RA_CHARACTER_RA_TEAM.cardsModifierTitle": "Reclamation Team Cards",
+  "RA_CHARACTER_RA_TEAM.cardsModifierDescription": "Reclamation Team cards appear in rewards and shops.",
+  "RA_CHARACTER_RA_TEAM.pronounSubject": "they",
+  "RA_CHARACTER_RA_TEAM.pronounObject": "them",
+  "RA_CHARACTER_RA_TEAM.pronounPossessive": "theirs",
+  "RA_CHARACTER_RA_TEAM.possessiveAdjective": "their"
+}

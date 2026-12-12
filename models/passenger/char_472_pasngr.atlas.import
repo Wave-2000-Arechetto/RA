@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://c6tjjjmx0j3c3"
+path="res://.godot/imported/char_472_pasngr.atlas-e526d927a5f308b5e99da37247af3f6f.spatlas"
+
+[deps]
+
+source_file="res://RA/models/passenger/char_472_pasngr.atlas"
+dest_files=["res://.godot/imported/char_472_pasngr.atlas-e526d927a5f308b5e99da37247af3f6f.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

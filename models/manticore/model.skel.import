@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://braio4xq3i02i"
+path="res://.godot/imported/model.skel-a52f44acb1373328daed596fc6586253.spskel"
+
+[deps]
+
+source_file="res://RA/models/manticore/model.skel"
+dest_files=["res://.godot/imported/model.skel-a52f44acb1373328daed596fc6586253.spskel"]
+
+[params]
+

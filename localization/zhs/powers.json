@@ -1,0 +1,6 @@
+{
+  "RA_POWER_TEMPORARY_HP_POWER.title": "临时生命",
+  "RA_POWER_TEMPORARY_HP_POWER.description": "在本场战斗中抵消至多{Amount}点生命损失。",
+  "RA_POWER_SCORPION_VENOM.title": "蝎毒",
+  "RA_POWER_SCORPION_VENOM.description": "受到的伤害增加20%。回合开始时失去5点生命和1层蝎毒。"
+}

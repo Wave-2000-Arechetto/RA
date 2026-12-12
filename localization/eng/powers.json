@@ -1,0 +1,6 @@
+{
+  "RA_POWER_TEMPORARY_HP_POWER.title": "Temporary HP",
+  "RA_POWER_TEMPORARY_HP_POWER.description": "Absorbs up to {Amount} HP loss this combat.",
+  "RA_POWER_SCORPION_VENOM.title": "Scorpion Venom",
+  "RA_POWER_SCORPION_VENOM.description": "Takes 20% more damage. At turn start, loses 5 HP and 1 Scorpion Venom."
+}

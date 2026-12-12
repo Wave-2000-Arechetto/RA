@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://cdjrhg3ugxesn"
+path="res://.godot/imported/char_4058_pepe.atlas-b017cb80bc9ee82f80051a2502977377.spatlas"
+
+[deps]
+
+source_file="res://RA/models/pepe/char_4058_pepe.atlas"
+dest_files=["res://.godot/imported/char_4058_pepe.atlas-b017cb80bc9ee82f80051a2502977377.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

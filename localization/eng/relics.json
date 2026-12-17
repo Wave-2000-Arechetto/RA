@@ -1,5 +1,20 @@
 {
   "RA_RELIC_PLANS_SET1.title": "Resource Planning Station I",
   "RA_RELIC_PLANS_SET1.description": "Records the squad's front and back members.",
-  "RA_RELIC_PLANS_SET1.flavor": "Solar Valley Industries"
+  "RA_RELIC_PLANS_SET1.flavor": "Solar Valley Industries",
+  "RA_RELIC_DEFEND_PACK.title": "Defense Kit",
+  "RA_RELIC_DEFEND_PACK.description": "At the start of each combat, apply [gold]Blocked[/gold] to a random enemy, reducing its attack damage by 20%.",
+  "RA_RELIC_DEFEND_PACK.flavor": "",
+  "RA_RELIC_SAVE_WATER.title": "Water Reserve",
+  "RA_RELIC_SAVE_WATER.description": "At the start of each combat, channel 1 [gold]Clear Water Ring[/gold].",
+  "RA_RELIC_SAVE_WATER.flavor": "",
+  "RA_RELIC_ONLY_NAMED.title": "The Only Named Thing",
+  "RA_RELIC_ONLY_NAMED.description": "At the start of each combat, add a Thorne to your hand.",
+  "RA_RELIC_ONLY_NAMED.flavor": "Why was that machine the only one given a name?",
+  "RA_RELIC_VEIL.title": "Veil",
+  "RA_RELIC_VEIL.description": "If you played no Manticore Attack last turn, gain 1 [gold]Hidden[/gold]. Your next Manticore Attack applies 1 [gold]Scorpion Venom[/gold] to ALL enemies.",
+  "RA_RELIC_VEIL.flavor": "",
+  "RA_RELIC_SPECIAL_HAMMER.title": "Heavy Hammer",
+  "RA_RELIC_SPECIAL_HAMMER.description": "When an Attack deals more than 10 unblocked damage, deal 3 damage to ALL enemies.",
+  "RA_RELIC_SPECIAL_HAMMER.flavor": ""
 }

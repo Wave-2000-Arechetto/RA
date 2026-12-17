@@ -1,5 +1,20 @@
 {
   "RA_RELIC_PLANS_SET1.title": "资源规划站Ⅰ",
   "RA_RELIC_PLANS_SET1.description": "记录小队的前位和后位成员。",
-  "RA_RELIC_PLANS_SET1.flavor": "太阳谷工业"
+  "RA_RELIC_PLANS_SET1.flavor": "太阳谷工业",
+  "RA_RELIC_DEFEND_PACK.title": "防护套装包",
+  "RA_RELIC_DEFEND_PACK.description": "每场战斗开始时，使一名随机敌人受到[gold]阻挡[/gold]，攻击伤害降低20%。",
+  "RA_RELIC_DEFEND_PACK.flavor": "",
+  "RA_RELIC_SAVE_WATER.title": "蓄水装置",
+  "RA_RELIC_SAVE_WATER.description": "每场战斗开始时，生成1个[gold]清水环[/gold]。",
+  "RA_RELIC_SAVE_WATER.flavor": "",
+  "RA_RELIC_ONLY_NAMED.title": "唯一命名之物",
+  "RA_RELIC_ONLY_NAMED.description": "每场战斗开始时，将一张索恩加入手牌。",
+  "RA_RELIC_ONLY_NAMED.flavor": "但到底是为何，只有那台机器获得了名字？",
+  "RA_RELIC_VEIL.title": "面纱",
+  "RA_RELIC_VEIL.description": "若上回合没有打出狮蝎攻击牌，获得1层[gold]潜伏[/gold]。下一张狮蝎攻击牌对所有敌人施加1层[gold]蝎毒[/gold]。",
+  "RA_RELIC_VEIL.flavor": "",
+  "RA_RELIC_SPECIAL_HAMMER.title": "重锤",
+  "RA_RELIC_SPECIAL_HAMMER.description": "当一次攻击造成超过10点未格挡伤害时，对所有敌人造成3点伤害。",
+  "RA_RELIC_SPECIAL_HAMMER.flavor": ""
 }
